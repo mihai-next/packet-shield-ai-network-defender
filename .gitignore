@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+artifacts/
+artifacts_v2/
+.env
+app_backup.py
+*.log
+
+.agents/
+.claude/
