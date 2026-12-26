@@ -2,6 +2,8 @@
 
 Educational network intrusion detection prototype built with Python, PyTorch, scikit-learn, Streamlit and FastAPI.
 
+🌐 Project page with screenshots (in Romanian): [mihaitech.ro](https://mihaitech.ro/detectare-atacuri-ai.html)
+
 ## English
 
 The project classifies historical NSL-KDD network connection records as normal or suspicious. It includes two trained neural-network configurations, a local interactive dashboard and a REST API.
@@ -68,3 +70,7 @@ Versiunea 2 a crescut acuratețea de la 78,81% la 81,84%, scorul F1 de la 78,52%
 Pentru instalare, urmează comenzile din secțiunea Local setup. Datele și modelele binare nu sunt publicate; modelele se generează local cu scripturile de antrenare.
 
 **Limitări:** analiza este offline, setul de date este istoric, iar aplicația nu înlocuiește un IDS de producție. Docker și verificarea completă a predicțiilor API rămân etape ulterioare.
+
+🌐 Pagina proiectului, cu imagini: [mihaitech.ro/detectare-atacuri-ai](https://mihaitech.ro/detectare-atacuri-ai.html)
+
+Autor: Mihai Emil Laposi · [mihaitech.ro](https://mihaitech.ro)
